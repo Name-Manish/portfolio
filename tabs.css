@@ -1,0 +1,118 @@
+:root{
+    --bg-color: #697565;
+    --tx-color: #ECDFCC;
+    --bx-color: #1E201E;
+    --animation-color: #3C3D37;
+
+    --newC1-color: #CAAA98;
+    --newC2-color: #9A8678;
+    --newC3-color: #4B4038;
+    --newC4-color: #202940;
+}
+
+#about{
+    background-color: var(--newC4-color);
+    color: var(--newC1-color);
+    margin: auto;
+    width: 95vw;
+    padding: 3rem;
+    margin-top: 2rem;
+    text-wrap: inherit;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 1rem;
+    box-shadow: 0px 0px 6px 2px var(--newC2-color);
+}
+.title{
+    color: var(--tx-color);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+#skills{
+    margin: auto;
+    margin-top: 2rem;
+    width: 95vw;
+    padding: 2rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+    gap: 2rem;
+}
+.frontend, .backend, .database{
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 95vw;
+    display: grid;
+    justify-content: center;
+    align-items:center;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    padding: 1rem;
+    padding-top: 4rem;
+    gap: 2rem;
+    position: relative;
+}
+.skill{
+    color: var(--bx-color);
+    position: absolute;
+    top: 15px;
+    left: 4.5rem;
+
+}
+.Child{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1E201E;
+    border-radius: 8px;
+    padding: 2rem;
+    gap: 1rem;
+
+    
+}
+
+.Child:hover{
+    animation-name: boxes;
+    animation-duration: 0.3s;
+    animation-timing-function: ease;
+    animation-fill-mode: forwards;
+    cursor: pointer;
+}
+@keyframes boxes{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.01);
+    }
+}
+
+.Child>img{
+    height: 3rem;
+    border-radius: 50%;
+}
+.img{
+    position: absolute;
+    height: 3rem;
+    border-radius: 50%;
+    top: 10px;
+    left: 1rem;
+}
+
+
