@@ -1,94 +1,735 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="header.css">
-  <link rel="stylesheet" href="tabs.css">
-</head>
-<body>
-  
-<header>
-  <h1>Portfolio</h1>
-  <nav id="togle">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <div id="togle_btm">
-    &#9776;
-  </div>
-</header>
+  <head>
+    <meta charset="UTF-8" />
 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <meta
+      name="description"
+      content="Manish Kumar — Full Stack Developer, Node.js Developer and AI/ML Enthusiast."
+    />
 
+    <title>Manish Kumar | Full Stack Developer</title>
 
-<section id="about">
-    <h1 class="title">Full Stack Web Developer | MERN Stack Developer</h1>
-    <h3 class="description1">Full Stack Web Developer experienced in HTML, CSS, JavaScript, Node.js, Express, and MongoDB for building scalable web solutions.</h3>
-  </section>
-  
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
+  <body>
+    <!-- =========================================
+     NAVBAR
+========================================= -->
 
-  
-  <section id="skills">
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo"> MK<span>.</span> </a>
 
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+          ☰
+        </button>
 
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li>
+              <a href="#home">Home</a>
+            </li>
 
+            <li>
+              <a href="#about">About</a>
+            </li>
 
+            <li>
+              <a href="#skills">Skills</a>
+            </li>
 
-    <div class="frontend">
+            <li>
+              <a href="#projects">Projects</a>
+            </li>
 
-      <img class="img" src="./images/frontend.png" alt="err" class="logo">
-      <h1 class="skill">Frontend</h1>
-      <div class="Child">
-        <img src="./images/html.png" alt="err" class="logo">
-        <h3 class="skillName">HTML</h3>
+            <li>
+              <a href="#resume">Resume</a>
+            </li>
+
+            <li>
+              <a href="#journey">Journey</a>
+            </li>
+
+            <li>
+              <a href="#contact">Contact</a>
+            </li>
+          </ul>
+        </nav>
       </div>
-      <div class="Child">
-        <img src="./images/css.png" alt="" class="logo">
-        <h3 class="skillName">CSS</h3>
-      </div>
-      <div class="Child">
-        <img src="./images/js.png" alt="" class="logo">
-        <h3 class="skillName">JavaScript</h3>
-      </div>
-    </div>
-    
+    </header>
 
+    <main>
+      <!-- =========================================
+     HERO
+========================================= -->
 
-    
-    <div class="backend">
-      <img class="img" src="./images/backend.png" alt="err" class="logo">
-      <h1 class="skill">Backend</h1>
-      <div class="Child">
-        <img src="./images/node.png" alt="" class="logo">
-        <h3 class="skillName">Node.js</h3>
-      </div>
-      <div class="Child">
-        <img src="./images/express.png" alt="" class="logo">
-        <h3 class="skillName">Express.js</h3>
-      </div>
-    </div>
-    
-    
-    
-    <div class="database">
-      <img class="img" src="./images/backend.png" alt="err" class="logo">
-      <h1 class="skill">Database</h1>
-      <div class="Child">
-        <img src="./images/mongodb.png" alt="" class="logo">
-        <h3 class="skillName">MongoDB</h3>
-      </div>
-    </div>
-    
-</section>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="status-dot"></span>
 
-<footer id="contact">
-    data
-</footer>
-<script src="script.js"></script>
-</body>
+              Full Stack Developer • AI Enthusiast
+            </div>
+
+            <h1>
+              Hi, I'm
+
+              <span> Manish Kumar. </span>
+
+              <br />
+
+              I build
+              <span> web applications. </span>
+            </h1>
+
+            <p class="hero-description">
+              I build responsive web applications using HTML, CSS, JavaScript,
+              React, Node.js, Express.js and MongoDB. I can build user-based
+              authentication systems and integrate AI capabilities into
+              applications using Node.js.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary"> View Projects → </a>
+
+              <a href="#resume" class="btn btn-secondary"> View Resume </a>
+            </div>
+
+            <div class="hero-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+
+          <!-- HERO VISUAL -->
+
+          <div class="hero-visual">
+            <div class="profile-orb">
+              <span>MK</span>
+            </div>
+
+            <div class="terminal">
+              <div><span>$</span> whoami</div>
+
+              <div>manish@developer:~$ full-stack</div>
+
+              <br />
+
+              <div><span>$</span> stack</div>
+
+              <div>React • Node • Express • MongoDB</div>
+
+              <br />
+
+              <div><span>$</span> learning</div>
+
+              <div>Python • Data Analysis • AI/ML</div>
+
+              <br />
+
+              <div><span>$</span> dsa</div>
+
+              <div>C++ → Data Structures & Algorithms</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+     ABOUT
+========================================= -->
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">01 — ABOUT</p>
+
+            <h2>
+              Developer focused on
+              <br />
+              building real applications.
+            </h2>
+
+            <p>
+              I enjoy building complete web applications from frontend
+              interfaces to backend APIs, databases and authentication systems.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="card">
+              <h3>Who I am</h3>
+
+              <p>
+                I'm Manish Kumar, a developer focused on full-stack web
+                development. I have learned HTML, CSS, JavaScript, React,
+                Node.js, Express.js and MongoDB.
+              </p>
+
+              <p>
+                I can build user-based authentication systems and backend APIs,
+                and I can also integrate AI capabilities into Node.js
+                applications.
+              </p>
+
+              <p>
+                Currently, I'm learning Python with data analysis and moving
+                toward AI/ML using Python.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Quick Profile</h3>
+
+              <div class="facts">
+                <div class="fact">
+                  <span> Name </span>
+
+                  <strong> Manish Kumar </strong>
+                </div>
+
+                <div class="fact">
+                  <span> Primary Focus </span>
+
+                  <strong> Full Stack Development </strong>
+                </div>
+
+                <div class="fact">
+                  <span> Backend </span>
+
+                  <strong> Node.js + Express.js </strong>
+                </div>
+
+                <div class="fact">
+                  <span> Database </span>
+
+                  <strong> MongoDB </strong>
+                </div>
+
+                <div class="fact">
+                  <span> AI </span>
+
+                  <strong> Node.js AI Integration </strong>
+                </div>
+
+                <div class="fact">
+                  <span> Currently Learning </span>
+
+                  <strong> Python + Data Analysis </strong>
+                </div>
+
+                <div class="fact">
+                  <span> DSA </span>
+
+                  <strong> C++ </strong>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+     SKILLS
+========================================= -->
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">02 — SKILLS</p>
+
+            <h2>Technologies I work with.</h2>
+
+            <p>
+              My current technical stack and the technologies I'm actively
+              learning.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <!-- FRONTEND -->
+
+            <article class="card skill-card">
+              <div class="skill-icon">🌐</div>
+
+              <h3>Frontend</h3>
+
+              <ul>
+                <li>HTML5</li>
+
+                <li>CSS3</li>
+
+                <li>JavaScript</li>
+
+                <li>React.js</li>
+
+                <li>Responsive Design</li>
+              </ul>
+            </article>
+
+            <!-- BACKEND -->
+
+            <article class="card skill-card">
+              <div class="skill-icon">⚙️</div>
+
+              <h3>Backend</h3>
+
+              <ul>
+                <li>Node.js</li>
+
+                <li>Express.js</li>
+
+                <li>REST APIs</li>
+
+                <li>Authentication</li>
+
+                <li>User-based Systems</li>
+              </ul>
+            </article>
+
+            <!-- DATABASE -->
+
+            <article class="card skill-card">
+              <div class="skill-icon">🗄️</div>
+
+              <h3>Database</h3>
+
+              <ul>
+                <li>MongoDB</li>
+
+                <li>CRUD Operations</li>
+
+                <li>Data Modeling</li>
+
+                <li>Database Integration</li>
+              </ul>
+            </article>
+
+            <!-- AI -->
+
+            <article class="card skill-card">
+              <div class="skill-icon">🤖</div>
+
+              <h3>AI & Learning</h3>
+
+              <ul>
+                <li>AI API Integration</li>
+
+                <li>Node.js AI Applications</li>
+
+                <li>Python</li>
+
+                <li>Data Analysis</li>
+
+                <li>AI/ML — Learning</li>
+              </ul>
+            </article>
+
+            <!-- DSA -->
+
+            <article class="card skill-card">
+              <div class="skill-icon">🧠</div>
+
+              <h3>DSA</h3>
+
+              <ul>
+                <li>C++</li>
+
+                <li>Data Structures</li>
+
+                <li>Algorithms</li>
+
+                <li>Problem Solving</li>
+              </ul>
+            </article>
+
+            <!-- FULL STACK -->
+
+            <article class="card skill-card">
+              <div class="skill-icon">🚀</div>
+
+              <h3>Full Stack</h3>
+
+              <ul>
+                <li>Frontend + Backend</li>
+
+                <li>API Integration</li>
+
+                <li>Authentication</li>
+
+                <li>Database Applications</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+     PROJECTS
+========================================= -->
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">03 — PROJECTS</p>
+
+            <h2>My Projects</h2>
+
+            <p>
+              Projects showcasing my journey in full-stack development,
+              authentication, databases, and AI integration.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- PROJECT 1 -->
+
+            <article class="card project-card">
+              <div>
+                <span class="project-number"> 01 / FULL STACK </span>
+
+                <h3>Authentication-Based Todo Application</h3>
+
+                <p>
+                  A full-stack Todo application where users can securely
+                  register, log in, and manage their personal tasks. Each user's
+                  todos are stored and managed separately using authentication
+                  and a MongoDB database.
+                </p>
+
+                <div class="tags">
+                  <span>React</span>
+
+                  <span>Node.js</span>
+
+                  <span>Express.js</span>
+
+                  <span>MongoDB</span>
+
+                  <span>Authentication</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <!-- Apna actual GitHub link yaha lagao -->
+                <a href="https://github.com/Name-Manish" target="_blank">
+                  GitHub ↗
+                </a>
+
+                <!-- Apna actual deployed project link yaha lagao -->
+                <a href="https://todo-app-gma4.onrender.com" target="_blank">
+                  Live Demo ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 2 -->
+
+            <article class="card project-card">
+              <div>
+                <span class="project-number"> 02 / BACKEND </span>
+
+                <h3>REST API Application</h3>
+
+                <p>
+                  Backend application using Node.js and Express.js with REST
+                  APIs, MongoDB database integration and user-based operations.
+                </p>
+
+                <div class="tags">
+                  <span>Node.js</span>
+
+                  <span>Express.js</span>
+
+                  <span>MongoDB</span>
+
+                  <span>REST API</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/Name-Manish" target="_blank">
+                  GitHub ↗
+                </a>
+
+                <a href="#" target="_blank"> API Demo ↗ </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 3 -->
+
+            <article class="card project-card">
+              <div>
+                <span class="project-number"> 03 / AI </span>
+
+                <h3>AI Powered Web Application</h3>
+
+                <p>
+                  A web application that integrates AI capabilities into a
+                  Node.js backend to provide intelligent features to users.
+                </p>
+
+                <div class="tags">
+                  <span>React</span>
+
+                  <span>Node.js</span>
+
+                  <span>Express.js</span>
+
+                  <span>AI API</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/Name-Manish" target="_blank">
+                  GitHub ↗
+                </a>
+
+                <a href="#" target="_blank"> Details ↗ </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 4 -->
+
+            <article class="card project-card">
+              <div>
+                <span class="project-number"> 04 / DATA </span>
+
+                <h3>Python Data Analysis</h3>
+
+                <p>
+                  A growing collection of Python projects focused on data
+                  cleaning, analysis, visualization and preparing data for
+                  future machine-learning workflows.
+                </p>
+
+                <div class="tags">
+                  <span>Python</span>
+
+                  <span>NumPy</span>
+
+                  <span>Pandas</span>
+
+                  <span>Data Analysis</span>
+                </div>
+              </div>
+
+              <div class="project-links">
+                <a href="https://github.com/Name-Manish" target="_blank">
+                  GitHub ↗
+                </a>
+
+                <a href="#" target="_blank"> Details ↗ </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+     RESUME
+========================================= -->
+
+      <section class="section resume-section" id="resume">
+        <div class="container">
+          <div class="resume-box">
+            <div class="resume-content">
+              <p class="section-label">04 — RESUME</p>
+
+              <h2>
+                Want to know more
+                <br />
+                about me?
+              </h2>
+
+              <p>
+                Download my resume to explore my technical skills, projects,
+                education and development journey.
+              </p>
+
+              <div class="resume-buttons">
+                <!--
+                        Resume file ko isi folder me rakho:
+                        resume.pdf
+                    -->
+
+                <a href="resume.pdf" download class="btn btn-primary">
+                  Download Resume ↓
+                </a>
+
+                <a href="resume.pdf" target="_blank" class="btn btn-secondary">
+                  View Resume ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="resume-icon">
+              <div class="document-icon">
+                <span> PDF </span>
+
+                <strong> CV </strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+     JOURNEY
+========================================= -->
+
+      <section class="section" id="journey">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">05 — JOURNEY</p>
+
+            <h2>
+              Learning. Building.
+              <br />
+              Improving.
+            </h2>
+
+            <p>
+              My current roadmap from full-stack development toward data and
+              AI/ML.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <span> COMPLETED </span>
+
+              <h3>Frontend Development</h3>
+
+              <p>HTML, CSS, JavaScript, responsive web design and React.js.</p>
+            </div>
+
+            <div class="timeline-item">
+              <span> COMPLETED </span>
+
+              <h3>Backend Development</h3>
+
+              <p>
+                Node.js, Express.js, REST APIs, backend architecture and
+                user-based applications.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span> COMPLETED </span>
+
+              <h3>Database & Authentication</h3>
+
+              <p>
+                MongoDB, CRUD operations, user authentication and protected
+                application systems.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span> CURRENTLY LEARNING </span>
+
+              <h3>Python & Data Analysis</h3>
+
+              <p>
+                Learning Python for data analysis, NumPy, Pandas and practical
+                data-processing workflows.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span> NEXT GOAL </span>
+
+              <h3>AI / ML with Python</h3>
+
+              <p>
+                Planning to move deeper into machine learning and AI using
+                Python.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span> PARALLEL </span>
+
+              <h3>DSA with C++</h3>
+
+              <p>
+                Strengthening problem-solving skills through Data Structures and
+                Algorithms using C++.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+     CONTACT
+========================================= -->
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-box">
+            <p class="section-label">06 — CONTACT</p>
+
+            <h2>Let's build something useful.</h2>
+
+            <p>
+              Interested in web development, backend systems, AI applications or
+              technology projects? Let's connect.
+            </p>
+
+            <div class="social-links">
+              <!-- Replace with your GitHub -->
+
+              <a
+                href="https://github.com/Name-Manish"
+                target="_blank"
+                class="btn btn-secondary"
+              >
+                GitHub ↗
+              </a>
+
+              <!-- Replace with your LinkedIn -->
+
+              <a
+                href="https://www.linkedin.com/in/manish-sharma-me?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank"
+                class="btn btn-secondary"
+              >
+                LinkedIn ↗
+              </a>
+
+              <!-- Replace your email -->
+
+              <a href="mailto:manishcenter4@gmail.com" class="btn btn-primary">
+                Email Me
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================
+     FOOTER
+========================================= -->
+
+    <footer>
+      <div class="container">
+        <p>© 2026 Manish Kumar. Built with HTML, CSS & JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
